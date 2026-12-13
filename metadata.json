@@ -1,0 +1,6 @@
+{
+  "name": "AquaTrack",
+  "description": "3D AI-powered aquarium management ecosystem for freshwater, saltwater, and reef aquariums with water chemistry monitoring, livestock compatibility, maintenance planning, and a complete Django REST backend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

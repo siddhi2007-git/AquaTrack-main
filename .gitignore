@@ -1,0 +1,31 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+
+# Environment & Secret Files (never commit actual credentials)
+.env
+.env.*
+aquatrack_backend/.env
+aquatrack_backend/.env.*
+!.env.example
+!aquatrack_backend/.env.example
+*.pem
+*.key
+.secrets/
+
+# Python / Django
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+staticfiles/
+aquatrack_backend/staticfiles/
+aquatrack_backend/media/
+*.sqlite3*
+
+

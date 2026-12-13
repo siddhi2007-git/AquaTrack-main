@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ocean-deep: #061B2B;
+  --color-ocean-midnight: #092D42;
+  --color-ocean-teal: #087F8C;
+  --color-ocean-turquoise: #27D6C5;
+  --color-ocean-aqua: #75E6DA;
+  --color-ocean-coral: #FF927E;
+  --color-ocean-pearl: #F3FAFA;
+
+  --font-display: "Outfit", system-ui, -apple-system, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #061B2B;
+    color: #F3FAFA;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom subtle underwater scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #061B2B;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #0F405B;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #087F8C;
+}
+
+/* Surface helpers that stay fast and crisp (no heavy blur over WebGL) */
+.ocean-panel {
+  background: linear-gradient(155deg, rgba(12, 54, 79, 0.76) 0%, rgba(7, 32, 50, 0.82) 100%);
+  border: 1px solid rgba(117, 230, 218, 0.16);
+  box-shadow: inset 0 1px 0 rgba(117, 230, 218, 0.09), 0 12px 30px -16px rgba(2, 10, 18, 0.85);
+  backdrop-filter: blur(8px);
+}
+
+.ocean-panel-solid {
+  background-color: #092D42;
+  border: 1px solid rgba(117, 230, 218, 0.16);
+}
+
+.ocean-hud {
+  background-color: rgba(6, 27, 43, 0.88);
+  border: 1px solid rgba(117, 230, 218, 0.18);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #061B2B !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}
